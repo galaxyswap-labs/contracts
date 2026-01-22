@@ -1,0 +1,26 @@
+{
+  "name": "galaxyswap",
+  "version": "1.0.0",
+  "description": "GalaxySwap - Blockchain DeFi project with SoloVault",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "blockchain",
+    "solidity",
+    "defi",
+    "vault"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.13.0",
+    "chai": "^4.3.7",
+    "ethers": "^6.0.0"
+  }
+}
